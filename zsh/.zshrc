@@ -72,6 +72,8 @@ ZSH_THEME="michelebologna"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
+# Load nvm on first use of node/npm/npx/nvm (saves ~0.5s per shell)
+export NVM_LAZY_LOAD=true
 plugins=(
 	git
 	zsh-syntax-highlighting
