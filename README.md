@@ -29,4 +29,5 @@ ln -sf ~/dotfiles-config/nvim/spell/en.utf-8.add ~/.config/nvim/spell/en.utf-8.a
 Run `:Lazy restore` after pulling on a machine, before installing or updating plugins —
 otherwise lazy.nvim rewrites `lazy-lock.json` from that machine's older state.
 
-nvim 0.11+ is required; the config uses APIs that older builds do not have.
+nvim 0.12+ and tree-sitter CLI 0.26.1+ are required (the pinned nvim-treesitter needs both);
+see `nvim/README.md`.
