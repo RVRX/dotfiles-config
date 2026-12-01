@@ -1,6 +1,6 @@
 # dotfiles-config
 
-Personal config for nvim, zsh, tmux, lazygit, and iTerm2.
+Personal config for nvim, zsh, tmux, lazygit, git, and iTerm2.
 
 ## Installation
 

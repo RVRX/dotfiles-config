@@ -1,0 +1,12 @@
+# Use delta (https://github.com/dandavison/delta) as git's pager.
+# Included from ~/.gitconfig rather than copied -- see git/README.md.
+
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	line-numbers = true
+	navigate = true   # n / N to jump between files
+[merge]
+	conflictStyle = zdiff3

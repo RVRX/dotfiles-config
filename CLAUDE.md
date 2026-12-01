@@ -22,10 +22,11 @@ There is no installer. An `install.sh` existed until it was orphaned by the vim-
 | `lazygit/config.yml` | `~/.config/lazygit/config.yml` (macOS: `~/Library/Application Support/lazygit/config.yml`) |
 | `iTerm2/com.googlecode.iterm2.plist` | imported through iTerm2 preferences, not copied |
 | `claude/statusline-command.sh` | `~/.claude/statusline-command.sh` (needs `jq`; enabled via `statusLine` in `~/.claude/settings.json`, which is deliberately not tracked) |
+| `git/delta.gitconfig` | **included** from `~/.gitconfig` via `[include] path = ~/dotfiles-config/git/delta.gitconfig`, not copied; `[user]` and other local settings stay in the live `~/.gitconfig` only |
 
 ## Important: most files are copies, not symlinks
 
-Only the two nvim files marked in the table above are symlinked (see below). Everything else is **copied** into place, which means the live config and the repo copy drift independently — and the repo copy is deliberately the *portable* version:
+Only the two nvim files marked in the table above are symlinked (see below), and `git/delta.gitconfig` is pulled in by a git `[include]`. Everything else is **copied** into place, which means the live config and the repo copy drift independently — and the repo copy is deliberately the *portable* version:
 
 - Machine-specific values are stripped or replaced with `~`-relative paths.
 - Local-only lines (work aliases, `pyenv`/`pipx` PATH entries, per-machine `export`s) live only in the live file, not here.
