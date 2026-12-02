@@ -102,6 +102,10 @@ source $ZSH/oh-my-zsh.sh
 # fi
 export EDITOR='nvim'
 
+# Let the trackpad/scroll wheel scroll inside less (and delta, which pages through it).
+# Hold Option to select text with the mouse while less is open.
+export LESS="-R --mouse --wheel-lines=3"
+
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64"
 
